@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: portal1vr still at v2026.09.24-bowman.1, last push 2026-10-12; nothing new.
+**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: BowmanFox portal1vr unchanged (pre-release 2026-09-24). Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: portal1vr still at v2026.09.24-bowman.1, last push 2026-10-12; nothing new._
 
 _Previous: **Last `/gr` pass: 2026-10-27 (estate sweep) — CHECK-IN.** Inbox empty. Watch check: portal1vr: no push since 2026-10-12, no release. Nothing new._
 
