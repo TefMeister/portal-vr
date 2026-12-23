@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: portal1vr active again, pre-release v2026.12.08-hyena (hyena avatar, Portal's own crosshair in VR, not yet headset-tested), plus a Corehub VR side project for a 2009 Portal 2 build; pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: portal1vr: last work 2026-12-10, no new release seen. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-12-12 — CHECK-IN.** Watch row re-checked: portal1vr active again, pre-release v2026.12.08-hyena (hyena avatar, Portal's own crosshair in VR, not yet headset-tested), plus a Corehub VR side project for a 2009 Portal 2 build; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: BowmanFox portal1vr unchanged (pre-release 2026-09-24). Nothing new._
 
