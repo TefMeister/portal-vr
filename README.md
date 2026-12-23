@@ -1,5 +1,11 @@
 # portal-vr
 
+> ### ⏸️ Paused (2026-09-23)
+>
+> **There is already a VR mod for Portal: [Portal 1 VR](https://github.com/BowmanFox/portal1vr)** by BowmanFox. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Portal** (2007), a flat-to-VR modding project. Started 2026-09-13.
 
 | Folder | What lives here |
